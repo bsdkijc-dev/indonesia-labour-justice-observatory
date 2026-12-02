@@ -2,11 +2,12 @@ cff-version: 1.2.0
 message: "If you use this research observatory, schema, or pipeline, please cite it as below."
 title: "Indonesia Labour Justice Observatory (ILJO) v1.0"
 version: 1.0.0
-date-released: 2026-11-23
+date-released: "2026-11-23"
 authors:
   - family-names: Mustafa
     given-names: Cecep
-    email: cecepmustafa97@gmail.com
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 repository-code: "https://github.com/bsdkijc-dev/indonesia-labour-justice-observatory"
 license: MIT
 keywords:
@@ -16,3 +17,10 @@ keywords:
   - Access to justice
   - Judicial empirical research
   - JPAIS
+identifiers:
+  - type: doi
+    value: "10.34740/kaggle/ds/13594780"
+    description: "Kaggle dataset: ILJO v1.0: PHI Synthetic Pilot Dataset"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/indonesia-labour-justice-observatory"
+    description: "GitHub repository"
